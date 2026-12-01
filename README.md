@@ -26,13 +26,13 @@ Total: **10,547** lines of code across **205** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6 / 10**
+Overall score: **5.9 / 10**
 
 Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,263 · **Forks**: 174 · **Open issues**: 434 · **Contributors**: 140
+- **Stars**: 2,263 · **Forks**: 175 · **Open issues**: 434 · **Contributors**: 140
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 0 | 1 | 1 | 3 |
-| last60d | 2026-10-01 | 0 | 11 | 1 | 1 | 1 | 24 |
-| 90d | 2026-09-01 | 0 | 16 | 2 | 1 | 1 | 31 |
-| last180d | 2026-06-03 | 0 | 27 | 3 | 6 | 1 | 51 |
-| 360d | 2025-12-05 | 0 | 36 | 4 | 8 | 2 | 63 |
-| last720d | 2024-12-10 | 0 | 79 | 5 | 24 | 9 | 244 |
+| 30d | 2026-11-01 | 0 | 1 | 0 | 1 | 1 | 3 |
+| last60d | 2026-10-02 | 0 | 11 | 1 | 1 | 1 | 24 |
+| 90d | 2026-09-02 | 0 | 16 | 2 | 1 | 1 | 31 |
+| last180d | 2026-06-04 | 0 | 27 | 3 | 6 | 1 | 51 |
+| 360d | 2025-12-06 | 0 | 36 | 4 | 8 | 2 | 63 |
+| last720d | 2024-12-11 | 0 | 79 | 5 | 24 | 9 | 244 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flit lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:27:21Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:26:36Z._
