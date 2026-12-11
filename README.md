@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,264 · **Forks**: 176 · **Open issues**: 434 · **Contributors**: 140
+- **Stars**: 2,264 · **Forks**: 176 · **Open issues**: 435 · **Contributors**: 140
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 308 · **Open PRs**: 22 · **Closed issues**: 330 · **Open issues**: 104 · **Commits**: 1475
+- **Releases**: 0 · **Merged PRs**: 308 · **Open PRs**: 23 · **Closed issues**: 330 · **Open issues**: 105 · **Commits**: 1475
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 1 | 0 | 1 | 0 | 3 |
-| last60d | 2026-10-11 | 0 | 10 | 0 | 1 | 1 | 23 |
-| 90d | 2026-09-11 | 0 | 15 | 2 | 1 | 1 | 30 |
-| last180d | 2026-06-13 | 0 | 27 | 3 | 6 | 1 | 51 |
-| 360d | 2025-12-15 | 0 | 35 | 4 | 8 | 2 | 62 |
-| last720d | 2024-12-20 | 0 | 79 | 5 | 23 | 8 | 244 |
+| 30d | 2026-11-11 | 0 | 1 | 1 | 1 | 1 | 3 |
+| last60d | 2026-10-12 | 0 | 10 | 1 | 1 | 2 | 23 |
+| 90d | 2026-09-12 | 0 | 15 | 3 | 1 | 2 | 30 |
+| last180d | 2026-06-14 | 0 | 27 | 4 | 6 | 2 | 51 |
+| 360d | 2025-12-16 | 0 | 35 | 5 | 8 | 3 | 62 |
+| last720d | 2024-12-21 | 0 | 79 | 6 | 23 | 9 | 244 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flit lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:29:36Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:17:58Z._
