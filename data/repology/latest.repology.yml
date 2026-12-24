@@ -1,44 +1,56 @@
-- repo: raspbian_stable
+- repo: deepin_23
+  subrepo: main
+  srcname: flit
+  binnames:
+    - flit
+  visiblename: flit
+  version: 3.9.0
+  origversion: 3.9.0-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - scott@kitterman.com
+  categories:
+    - python
+- repo: deepin_25
   subrepo: main
   srcname: flit
   binnames:
     - flit
   visiblename: flit
   version: 3.12.0
-  origversion: 3.12.0-1
+  origversion: 3.12.0-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - scott@kitterman.com
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: flit
+  binnames:
+    - flit
+  visiblename: flit
+  version: 3.0.0
+  origversion: 3.0.0-1
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
     - scott@kitterman.com
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: flit
   binnames:
     - python3-flit
     - flit
   visiblename: flit
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
+  version: 4.2.0
+  origversion: 4.2.0-1
+  status: newest
   maintainers:
     - team+python@tracker.debian.org
     - tchet@debian.org
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: flit
-  binnames:
-    - flit
-  visiblename: flit
-  version: 3.12.0
-  origversion: 3.12.0-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - scott@kitterman.com
   categories:
     - misc
 - repo: apertis_v2023
@@ -141,14 +153,14 @@
     - scott@kitterman.com
   categories:
     - misc
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: debian_13
+  subrepo: trixie/main
   srcname: flit
   binnames:
     - flit
   visiblename: flit
-  version: 3.8.0
-  origversion: 3.8.0-3
+  version: 3.12.0
+  origversion: 3.12.0-1
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -162,9 +174,9 @@
     - python3-flit
     - flit
   visiblename: flit
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
+  version: 4.2.0
+  origversion: 4.2.0-1
+  status: newest
   maintainers:
     - team+python@tracker.debian.org
     - tchet@debian.org
@@ -177,64 +189,9 @@
     - python3-flit
     - flit
   visiblename: flit
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - tchet@debian.org
-  categories:
-    - misc
-- repo: deepin_23
-  subrepo: main
-  srcname: flit
-  binnames:
-    - flit
-  visiblename: flit
-  version: 3.9.0
-  origversion: 3.9.0-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - scott@kitterman.com
-  categories:
-    - python
-- repo: deepin_25
-  subrepo: main
-  srcname: flit
-  binnames:
-    - flit
-  visiblename: flit
-  version: 3.12.0
-  origversion: 3.12.0-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - scott@kitterman.com
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: flit
-  binnames:
-    - flit
-  visiblename: flit
-  version: 3.0.0
-  origversion: 3.0.0-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - scott@kitterman.com
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: flit
-  binnames:
-    - python3-flit
-    - flit
-  visiblename: flit
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
+  version: 4.2.0
+  origversion: 4.2.0-1
+  status: newest
   maintainers:
     - team+python@tracker.debian.org
     - tchet@debian.org
@@ -261,9 +218,9 @@
     - python3-flit
     - flit
   visiblename: flit
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
+  version: 4.2.0
+  origversion: 4.2.0-1
+  status: newest
   maintainers:
     - team+python@tracker.debian.org
     - tchet@debian.org
@@ -419,6 +376,49 @@
     - scott@kitterman.com
   categories:
     - python
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: flit
+  binnames:
+    - flit
+  visiblename: flit
+  version: 3.8.0
+  origversion: 3.8.0-3
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - scott@kitterman.com
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: flit
+  binnames:
+    - flit
+  visiblename: flit
+  version: 3.12.0
+  origversion: 3.12.0-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - scott@kitterman.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: flit
+  binnames:
+    - python3-flit
+    - flit
+  visiblename: flit
+  version: 4.2.0
+  origversion: 4.2.0-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - tchet@debian.org
+  categories:
+    - misc
 - repo: spack
   srcname: flit
   visiblename: flit
@@ -530,14 +530,26 @@
     - python3-flit
     - flit
   visiblename: flit
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
+  version: 4.2.0
+  origversion: 4.2.0-1
+  status: newest
   maintainers:
     - team+python@tracker.debian.org
     - tchet@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: flit-git
+  binname: flit-git
+  visiblename: flit-git
+  version: 4.0.0.r0.gef7f319
+  origversion: 4.0.0.r0.gef7f319-1
+  status: rolling
+  summary: Simple packaging tool for simple Python packages.
+  maintainers:
+    - ilovemikael@aur
+  licenses:
+    - BSD
 - repo: void_x86_64
   subrepo: x86_64
   srcname: flit
